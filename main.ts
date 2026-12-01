@@ -515,7 +515,7 @@ function conjugate(cube, axis) {
 
 // Node budgets per variant, in visit order. The first variant also banks the
 // guaranteed short solution, so it gets the largest share.
-const VARIANT_CAPS = [30000000, 20000000, 20000000, 12000000, 12000000, 12000000];
+const VARIANT_CAPS = [15000000, 10000000, 10000000, 6000000, 6000000, 6000000];
 
 function solveCube(facelets) {
   const original = fromFacelets(facelets);
